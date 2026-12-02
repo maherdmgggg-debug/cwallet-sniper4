@@ -24,7 +24,7 @@ jobs:
           java-version: '17'
 
       - name: Extract project
-        run: unzip -o CwalletSniper_V4_BuildReady.zip
+        run: unzip -o CwalletSniper_V6_AppOnly.zip
 
       - name: Build APK
         working-directory: CwalletSniperAndroid
