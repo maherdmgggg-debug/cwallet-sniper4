@@ -24,7 +24,7 @@ jobs:
           java-version: '17'
 
       - name: Extract project
-        run: unzip -o CwalletSniper_V8_FixedLayout.zip
+        run: unzip -o CwalletSniper_V8_LooserSignals.zip
 
 
       - name: Build APK
